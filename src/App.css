@@ -1,0 +1,125 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main App container */
+.app {
+  min-height: 100vh;
+  position: relative;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main layout container */
+.main-container {
+  display: flex;
+  padding-top: 70px; /* Height of navbar */
+  min-height: calc(100vh - 120px); /* Viewport height minus navbar and footer */
+}
+
+/* Content area next to sidebar */
+.content-area {
+  flex: 1;
+  margin-left: 260px; /* Width of sidebar */
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+/* Footer styles */
+.footer {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  z-index: 10;
+}
+
+.footer p {
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  font-weight: 300;
+}
+
+/* Loading animation for content */
+.content-area.loading {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .main-container {
+    flex-direction: column;
+    padding-top: 60px;
+  }
+  
+  .content-area {
+    margin-left: 0;
+    padding: 1rem;
+    width: 100%;
+  }
+  
+  .footer {
+    padding: 0.8rem;
+    font-size: 0.8rem;
+  }
+}
+
+/* Small mobile devices */
+@media (max-width: 480px) {
+  .content-area {
+    padding: 0.8rem;
+  }
+  
+  .footer p {
+    font-size: 0.8rem;
+  }
+}
+
+
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
